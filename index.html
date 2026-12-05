@@ -70,6 +70,13 @@
       .ellis-branding-logos img { width: 260px; height: 105px; flex-basis: 260px; }
     }
 </style>
+<style>
+    /* Give oral paper titles and presenters more room on wider screens. */
+    @media (min-width: 850px) {
+      #program .program .program-row { grid-template-columns: minmax(125px, 0.8fr) minmax(180px, 1.2fr) minmax(0, 3fr); }
+      #program .program .program-row > :last-child { min-width: 0; overflow-wrap: anywhere; }
+    }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -240,12 +247,12 @@
 <div aria-label="Workshop program" class="program" role="table">
 <div class="program-row program-head" role="row"><div role="columnheader">Time</div><div role="columnheader">Session</div><div role="columnheader">Speaker(s)</div></div>
 <div class="program-row"><time>08:30 – 08:40</time><div>Opening Remarks</div><div>Organizers</div></div>
-<div class="program-row"><time>08:40 – 09:25</time><div>Invited Vision Talks · Efficiency</div><div>Rahim Entezari · Katharina Eggensperger · Michael Kamp</div></div>
-<div class="program-row"><time>09:25 – 10:00</time><div>Contributed Oral Presentations I (3 talks · 10 min each + Q&amp;A)</div><div>Speakers TBA</div></div>
+<div class="program-row"><time>08:40 – 09:25</time><div>Invited Vision Talks · Efficiency</div><div><strong style="color: #1c6fff;">Rahim Entezari · Katharina Eggensperger · Michael Kamp</strong></div></div>
+<div class="program-row"><time>09:25 – 10:00</time><div>Contributed Oral Presentations I (3 talks · 10 min each + Q&amp;A)</div><div><ol style="margin:0; padding-left:1.2em; overflow-wrap:anywhere;"><li style="margin-bottom:.65em;"><strong>Chris Pedersen</strong><br/><a href="https://openreview.net/forum?id=PzJ1BnzTwS" rel="noopener noreferrer" target="_blank">Understanding and Exploiting Weight Update Sparsity for Communication-Efficient Distributed RL</a></li><li style="margin-bottom:.65em;"><strong>Giacomo Lagomarsini</strong><br/><a href="https://openreview.net/forum?id=5aVnVHCPqV" rel="noopener noreferrer" target="_blank">Towards Efficient Diffusion Language Modeling via Parallel Reservoir Computing</a></li><li style="margin-bottom:.65em;"><strong>Erfan Mirzaei</strong><br/><a href="https://openreview.net/forum?id=RH9ZjXOrYj" rel="noopener noreferrer" target="_blank">Hot training errors predict cold test errors in the interpolation regime</a></li></ol></div></div>
 <div class="program-row break"><time>10:00 – 11:30</time><div><a href="#poster-session-1">Poster Session 1</a></div><div>—</div></div>
-<div class="program-row"><time>11:30 – 12:30</time><div>Invited Vision Talks · Scaling Laws &amp; Theory</div><div>Florian E. Dorner · Bruno Loureiro · Alexander van Meegen · Hannah Pinson</div></div>
+<div class="program-row"><time>11:30 – 12:30</time><div>Invited Vision Talks · Scaling Laws &amp; Theory</div><div><strong style="color: #1c6fff;">Florian E. Dorner · Bruno Loureiro · Alexander van Meegen · Hannah Pinson</strong></div></div>
 <div class="program-row break"><time>12:30 – 14:00</time><div>Lunch</div><div>—</div></div>
-<div class="program-row"><time>14:00 – 14:35</time><div>Contributed Oral Presentations II (3 talks · 10 min each + Q&amp;A)</div><div>Speakers TBA</div></div>
+<div class="program-row"><time>14:00 – 14:35</time><div>Contributed Oral Presentations II (3 talks · 10 min each + Q&amp;A)</div><div><ol style="margin:0; padding-left:1.2em; overflow-wrap:anywhere;"><li style="margin-bottom:.65em;"><strong>Niklas Forner</strong><br/><a href="https://openreview.net/forum?id=QRSUIHTAR4" rel="noopener noreferrer" target="_blank">Learning Dynamics of Chain-of-Thought State Tracking in a Solvable Transformer Model</a></li><li style="margin-bottom:.65em;"><strong>Ayush Kaushal</strong><br/><a href="https://openreview.net/forum?id=WfamdVi3VV" rel="noopener noreferrer" target="_blank">MegaTabICL: Efficient Scaling of Tabular Foundation Model Pretraining</a></li><li style="margin-bottom:.65em;"><strong>Jihao Andreas Lin</strong><br/><a href="https://openreview.net/forum?id=AgXix7hTsb" rel="noopener noreferrer" target="_blank">Estimating Optimal Hyperparameter Scaling Laws Efficiently through Power-Law Entropy Search</a></li></ol></div></div>
 <div class="program-row"><time>14:35 – 15:20</time><div>Grand Challenges &amp; Research Directions · Panel Discussion</div><div>Organizers + Panelists</div></div>
 <div class="program-row"><time>15:20 – 15:30</time><div>Closing Remarks &amp; Best Paper Announcement</div><div>Organizers</div></div>
 <div class="program-row break"><time>15:30 – 17:00</time><div><a href="#poster-session-2">Poster Session 2</a></div><div>—</div></div>
